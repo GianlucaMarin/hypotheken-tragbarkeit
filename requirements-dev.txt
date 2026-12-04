@@ -25,9 +25,7 @@ anyio==4.16.0 \
     #   watchfiles
 appnope==1.0.0 \
     --hash=sha256:6fe0c04218aab65c54c4ff81638cdbf848d89f5653b74d68638a137f200dd16e
-    # via
-    #   -r requirements-dev.in
-    #   ipykernel
+    # via -r requirements-dev.in
 asttokens==3.0.2 \
     --hash=sha256:9da13157f5b28becde0bd374fc677dcd3c290614264eff096f167c469cd9f933
     # via stack-data
@@ -1606,8 +1604,8 @@ tzdata==2026.6 \
 urllib3==2.8.0 \
     --hash=sha256:0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3
     # via requests
-uvicorn[standard]==0.54.0 \
-    --hash=sha256:505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf
+uvicorn[standard]==0.55.0 \
+    --hash=sha256:bee604c5af6e15fb0584913c632b222c09db1048c26fc05053203207c4b9e37d
     # via
     #   -c requirements.txt
     #   -r requirements.in
