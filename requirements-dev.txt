@@ -25,9 +25,7 @@ anyio==4.16.0 \
     #   watchfiles
 appnope==1.0.0 \
     --hash=sha256:6fe0c04218aab65c54c4ff81638cdbf848d89f5653b74d68638a137f200dd16e
-    # via
-    #   -r requirements-dev.in
-    #   ipykernel
+    # via -r requirements-dev.in
 asttokens==3.0.2 \
     --hash=sha256:9da13157f5b28becde0bd374fc677dcd3c290614264eff096f167c469cd9f933
     # via stack-data
@@ -330,8 +328,8 @@ debugpy==1.8.22 \
 executing==2.3.0 \
     --hash=sha256:736e859c9f8701f11fcf516856f26f562e04776387824b43a35a1dfe21c84122
     # via stack-data
-fastapi==0.165.0 \
-    --hash=sha256:896f48462042bb4f162147eb8fac7e858753dc1f486765709baf105d70e4fc5b
+fastapi==0.165.2 \
+    --hash=sha256:152bb705f68001b485d84082cd542b33629515ec6c17038e4bc868581de8a8c1
     # via
     #   -c requirements.txt
     #   -r requirements.in
